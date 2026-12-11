@@ -4,7 +4,7 @@ import random
 import time
 
 # Tamaño de la cuadrícula nxn
-n = 2
+n = 3
 
 size= (n, n)
 
